@@ -10,3 +10,80 @@ body {
 footer {
     margin-top: auto;
 }
+
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+    html {
+        color-scheme: light;
+    }
+
+    html.dark {
+        color-scheme: dark;
+    }
+}
+
+/* light modus */
+html:not(.dark) body {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+html:not(.dark) .text-white {
+    color: #0f172a;
+}
+
+html:not(.dark) .text-slate-200 {
+    color: #1e293b;
+}
+
+html:not(.dark) .text-slate-300 {
+    color: #334155;
+}
+
+html:not(.dark) .text-slate-400 {
+    color: #475569;
+}
+
+html:not(.dark) .bg-slate-800 {
+    background-color: #ffffff;
+}
+
+html:not(.dark) .border-slate-500,
+html:not(.dark) .border-slate-600 {
+    border-color: #94a3b8;
+}
+
+html:not(.dark) .border-slate-700 {
+    border-color: #cbd5e1;
+}
+
+/* accentkleuren */
+html:not(.dark) .text-\[\#80C7EF\] {
+    color: #0369a1;
+}
+
+html:not(.dark) .text-\[\#26F0E9\] {
+    color: #0e7490;
+}
+
+html:not(.dark) .text-\[\#28F088\] {
+    color: #15803d;
+}
+
+html:not(.dark) .hover\:text-\[\#26F0E9\]:hover {
+    color: #0e7490;
+}
+
+html:not(.dark) .hover\:bg-slate-800:hover {
+    background-color: #e2e8f0;
+}
+
+html:not(.dark) .hover\:border-\[\#26F0E9\]:hover {
+    border-color: #0e7490;
+}
+
+html:not(.dark) .focus\:border-\[\#26F0E9\]:focus {
+    border-color: #0e7490;
+}

@@ -1,0 +1,44 @@
+[
+    {
+        "titel": "Netwerkmonitoring met Zabbix",
+        "samenvatting": "Een netwerk opvolgen en bewaken met Zabbix.",
+        "afbeelding": "images/Zabbix.png",
+        "alt": "Zabbix default dashboard",
+        "link": "zabbix.html"
+    },
+    {
+        "titel": "Netwerkanalyse met Wireshark",
+        "samenvatting": "Netwerkverkeer onderzoeken en analyseren.",
+        "afbeelding": "images/wireshark.png",
+        "alt": "Een Wireshark-bestand geopend met opgevangen pakketten",
+        "link": "wireshark.html"
+    },
+    {
+        "titel": "Virtualisatie met VMware",
+        "samenvatting": "Virtuele machines opzetten en beheren.",
+        "afbeelding": "images/vm's.png",
+        "alt": "Homescreen van VMware",
+        "link": "vmware.html"
+    },
+    {
+        "titel": "Datacom en netwerken",
+        "samenvatting": "De Webwiz-opdracht: een gestructureerd bekabeld netwerk voor een kantoor.",
+        "afbeelding": "images/webwiz.png",
+        "alt": "Webwiz opdracht physical view",
+        "link": "webwiz.html"
+    },
+    {
+        "titel": "Routering en Switching",
+        "samenvatting": "De Topdesign-opdracht: DHCP, NAT en toegangslijsten op een router.",
+        "afbeelding": "images/Topdesign.png",
+        "alt": "Opdracht Topdesign Routering en Switching",
+        "link": "topdesign.html"
+    },
+    {
+        "titel": "Scripting (PowerShell)",
+        "samenvatting": "Een Windows Server en een Windows-client automatisch instellen met een PowerShell-script.",
+        "afbeelding": "images/Scripting.png",
+        "alt": "Menu gemaakt met Windows Forms via PowerShell",
+        "link": "scripting.html"
+    }
+]

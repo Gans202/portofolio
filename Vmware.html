@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtualisatie met VMware — Thor Arnouts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/dark-mode.js"></script>
+    <script defer src="js/menu.js"></script>
+    <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <meta name="theme-color" content="#0b1120">
+</head>
+<body>
+    <header class="border-b border-slate-700">
+        <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between px-4 py-3 sm:flex-col sm:gap-2 lg:flex-row lg:justify-between">
+            <a href="index.html" class="shrink-0">
+                <img src="images/logo.png" alt="Logo van Thor Arnouts" width="200" height="200" class="size-12 rounded-full">
+            </a>
+            <input type="checkbox" id="menu-knop" class="peer sr-only">
+            <label for="menu-knop" class="cursor-pointer rounded-lg border border-slate-500 px-3 py-2 text-slate-200 peer-focus-visible:outline-2 peer-focus-visible:outline-[#26F0E9] sm:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6" aria-hidden="true">
+                    <path d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+                <span class="sr-only">Menu</span>
+            </label>
+            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block sm:block sm:w-auto">
+                <ul class="flex flex-col sm:flex-row sm:gap-2">
+                    <li>
+                        <a href="index.html" class="block rounded-lg px-3 py-2 text-slate-200 hover:bg-slate-800 hover:text-[#26F0E9]">Home</a>
+                    </li>
+                    <li class="group relative">
+                        <a href="portfolio.html" class="block rounded-lg px-3 py-2 text-slate-200 hover:bg-slate-800 hover:text-[#26F0E9]">Portfolio</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg border border-slate-700 bg-slate-800 p-2 shadow group-hover:block group-focus-within:block">
+                            <li><a href="zabbix.html" class="block rounded px-3 py-2 text-slate-200 hover:bg-slate-700 hover:text-[#26F0E9]">Zabbix</a></li>
+                            <li><a href="wireshark.html" class="block rounded px-3 py-2 text-slate-200 hover:bg-slate-700 hover:text-[#26F0E9]">Wireshark</a></li>
+                            <li><a href="vmware.html" aria-current="page" class="block rounded bg-[#28F088] px-3 py-2 font-semibold text-slate-900">VMware</a></li>
+                            <li><a href="webwiz.html" class="block rounded px-3 py-2 text-slate-200 hover:bg-slate-700 hover:text-[#26F0E9]">Webwiz</a></li>
+                            <li><a href="topdesign.html" class="block rounded px-3 py-2 text-slate-200 hover:bg-slate-700 hover:text-[#26F0E9]">Topdesign</a></li>
+                            <li><a href="scripting.html" class="block rounded px-3 py-2 text-slate-200 hover:bg-slate-700 hover:text-[#26F0E9]">Scripting</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="block rounded-lg px-3 py-2 text-slate-200 hover:bg-slate-800 hover:text-[#26F0E9]">Contact</a>
+                    </li>
+                    <button type="button" id="modus-knop" aria-label="Wissel tussen lichte en donkere modus"
+                            class="flex size-10 items-center justify-center rounded-lg text-slate-200 hover:bg-slate-800 hover:text-[#26F0E9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#26F0E9]">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-6 dark:hidden" aria-hidden="true">
+                            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden size-6 dark:block" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M12 2v2" /><path d="M12 20v2" />
+                            <path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" />
+                            <path d="M2 12h2" /><path d="M20 12h2" />
+                            <path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" />
+                        </svg>
+                    </button>
+                </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="mx-auto grid max-w-6xl grid-cols-1 gap-8 px-4 py-8 lg:grid-cols-3">
+        <main class="lg:col-span-2">
+            <article>
+                <h1 class="mb-6 text-3xl font-semibold tracking-tight text-white md:text-4xl">Virtualisatie met VMware</h1>
+                <img src="images/vm's.png" alt="Homescreen van VMware" width="1118" height="576" class="mb-6 aspect-video w-full rounded-lg object-cover">
+                <div class="flex flex-col gap-6 leading-relaxed text-slate-300">
+                    <section>
+                        <h2 class="mb-2 text-xl font-semibold text-[#80C7EF]">Situatie</h2>
+                        <p>Tijdens mijn opleiding Systeem- en netwerkbeheer aan de AP-hogeschool werkte ik met VMware, een programma om virtuele machines (VM's) te maken en te beheren. Met virtualisatie draai je meerdere computers en servers op één fysieke computer, zonder extra hardware te moeten kopen. Zo kan je veilig experimenteren met besturingssystemen, servers en netwerken.</p>
+                    </section>
+                    <section>
+                        <h2 class="mb-2 text-xl font-semibold text-[#80C7EF]">Aanpak</h2>
+                        <p class="mb-3">Ik bouwde in VMware een eigen labo op met veel verschillende virtuele machines. Ik werkte in stappen:</p>
+                        <ul class="flex list-disc flex-col gap-1 pl-5">
+                            <li><span class="font-semibold text-white">Windows:</span> VM's aangemaakt voor zowel Windows Server als Windows-clients.</li>
+                            <li><span class="font-semibold text-white">Linux:</span> VM's opgezet met onder meer Ubuntu, Debian, AlmaLinux en Kali Linux.</li>
+                            <li><span class="font-semibold text-white">Netwerk en beveiliging:</span> VM's voor firewalls en beveiliging, zoals pfSense, OPNsense en Wazuh.</li>
+                            <li><span class="font-semibold text-white">Monitoring:</span> een Zabbix-appliance als virtuele machine geïnstalleerd.</li>
+                            <li><span class="font-semibold text-white">Kopiëren en hergebruiken:</span> een bestaande VM gekloond om snel een extra machine te hebben.</li>
+                            <li><span class="font-semibold text-white">Beheren:</span> alle VM's overzichtelijk benoemd en per opdracht gebruikt.</li>
+                        </ul>
+                    </section>
+                    <section>
+                        <h2 class="mb-2 text-xl font-semibold text-[#80C7EF]">Resultaat</h2>
+                        <p class="mb-3">Ik kan netwerkverkeer vangen en er de belangrijkste gegevens uit halen.</p>
+                        <ul class="flex list-disc flex-col gap-1 pl-5">
+                            <li>Ik kan pakketten vangen en bekijken met Wireshark.</li>
+                            <li>Ik kan in de header zien van wie een pakket komt en voor wie het bestemd is.</li>
+                            <li>Ik kan de payload van een pakket bekijken.</li>
+                            <li>Ik kan bepalen op welke laag een pakket of protocol zich bevindt.</li>
+                            <li>Dat helpt me om netwerkverkeer te begrijpen en fouten op te sporen, en is een belangrijke basisvaardigheid voor netwerkbeheer.</li>
+                        </ul>
+                    </section>
+                </div>
+            </article>
+        </main>
+
+        <aside class="border-t border-slate-700 pt-6 lg:border-t-0 lg:border-l lg:pl-8 lg:pt-0 lg:self-start">
+            <nav aria-label="Kruimelpad">
+                <ol class="flex flex-wrap gap-2 text-sm text-slate-300">
+                    <li><a href="index.html" class="text-[#80C7EF] underline hover:text-[#26F0E9]">home</a></li>
+                    <li aria-hidden="true">&gt;</li>
+                    <li><a href="portfolio.html" class="text-[#80C7EF] underline hover:text-[#26F0E9]">projecten</a></li>
+                    <li aria-hidden="true">&gt;</li>
+                    <li aria-current="page">project 3</li>
+                </ol>
+            </nav>
+        </aside>
+    </div>
+
+    <footer class="border-t border-slate-700">
+        <div class="mx-auto flex max-w-6xl justify-end px-4 py-4 text-sm text-slate-400">
+            <p>&copy; 2026 Thor Arnouts</p>
+        </div>
+    </footer>
+</body>
+</html>
