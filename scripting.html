@@ -80,11 +80,28 @@
                     </section>
                     <section>
                         <h2 class="mb-2 text-xl font-semibold text-[#80C7EF]">Aanpak</h2>
-                        <p>Nog in te vullen voor later </p>
+                        <p class="mb-3">Ik schreef een PowerShell-script met een grafisch menu (Windows Forms) dat een Windows-server en een Windows-client automatisch instelt. Er is een menu voor de server en een voor de client, en elke stap kan je apart uitvoeren of via "Auto Install" in één keer. Ik werkte in stappen:</p>
+                        <ul class="flex list-disc flex-col gap-1 pl-5">
+                            <li><span class="font-semibold text-white">Basisinstellingen:</span> de naam van de server of client wijzigen, de MAC-adressen van de netwerkadapters tonen, naar een XML-bestand synchroniseren en de netwerkadapters initialiseren.</li>
+                            <li><span class="font-semibold text-white">Active Directory:</span> de rol AD Domain Services installeren en de server daarna promoveren tot domain controller.</li>
+                            <li><span class="font-semibold text-white">Structuur van het domein:</span> organizational units, security groups en domain users aanmaken, en de users toevoegen aan de juiste security groups.</li>
+                            <li><span class="font-semibold text-white">Bestanden en toegang:</span> mappen aanmaken, shares delen en ACL-rechten op de mappen zetten.</li>
+                            <li><span class="font-semibold text-white">Gegevens uit een extra bestand:</span> voor de OU's, groepen, users, mappen, shares en ACL's bestaat naast de gewone stap ook een variant die de gegevens uit een extra bestand haalt.</li>
+                            <li><span class="font-semibold text-white">Client:</span> de client een naam geven, de netwerkadapters instellen en de client laten aansluiten bij het domein (domain join).</li>
+                            <li><span class="font-semibold text-white">Beheer en controle:</span> het systeem opnieuw opstarten vanuit het menu en de logging testen.</li>
+                        </ul>
                     </section>
                     <section>
                         <h2 class="mb-2 text-xl font-semibold text-[#80C7EF]">Resultaat</h2>
-                        <p>Nog in te vullen voor later </p>
+                        <p class="mb-3">Met één script en een menu stel ik een volledige Windows-omgeving met domein automatisch in, in plaats van elke stap met de hand te doen.</p>
+                        <ul class="flex list-disc flex-col gap-1 pl-5">
+                            <li>Een Windows-server wordt via het menu een domain controller, met OU's, security groups, users, mappen, shares en ACL-rechten.</li>
+                            <li>Een Windows-client krijgt zijn instellingen en wordt automatisch lid van het domein.</li>
+                            <li>Met "Auto Install" lopen alle stappen na elkaar zonder tussenkomst, en elke stap kan ook afzonderlijk uitgevoerd worden.</li>
+                            <li>Door de gegevens uit een extra bestand te lezen, kan ik dezelfde omgeving met andere gebruikers en mappen opnieuw opbouwen zonder de code te wijzigen.</li>
+                            <li>Het menu in Windows Forms maakt het script ook bruikbaar voor wie de code niet kent.</li>
+                            <li>Ik leerde PowerShell gebruiken voor automatisatie en voor het beheer van Active Directory.</li>
+                        </ul>
                     </section>
                 </div>
             </article>
